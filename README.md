@@ -1,8 +1,10 @@
 # Omar Kashif Majeed
 
-**AI/ML Engineer**
+**AI & ML Engineer | ML Systems & Applied AI**
 
 MSc Data & Computer Science @ Heidelberg University
+
+BSc Artificial Intelligence @ GIKI
 
 Building AI systems across **Generative AI, Computer Vision, NLP, and Deep Learning**.
 
